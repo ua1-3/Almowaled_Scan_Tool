@@ -59,5 +59,25 @@ cat${IFS,}/etc//passwd
 $(rev<<<'dwssap/cte/ tac')
 echo ... | base64 -d | bash
 /{victim-id}/activity/attachments/
-
+rev /etc/hosts | rev
+od -An -c /etc/hosts | tr -d ' '
+cat $HOME/../../etc/hosts
+cat ${PWD}/../../../etc/hosts
+grep "" /etc/hosts
+cut -c1- /etc/hosts
+paste /etc/hosts
+cat < /etc/hosts
+cat /proc/self/fd/0 < /etc/hosts
+cat /etc/hosts | base64 | base64 -d
+cat /etc/hosts | string collect
+cat /etc/hosts | while read line; echo 
+$line
+; end
+echo (cat /etc/hosts)
+tar cf - /etc/hosts | tar xf - -O  
+gzip -c /etc/hosts | gzip -d
+less /e*c/h*st*
+more /e{t,c}*/{o,h}*s*{s,t}
+strings /??c/??sts
+sort /etc/hosts | uniq
 
